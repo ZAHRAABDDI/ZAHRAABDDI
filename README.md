@@ -56,3 +56,10 @@
 | [Mediatheque DB](https://github.com/ZAHRAABDDI/Mediatheque-DB) | Library database design and management | SQL, MySQL, ERD |
 | [Mediatheque PHP](https://github.com/ZAHRAABDDI/Mediatheque-PHP) | Library management application | PHP, PDO, MySQL, Docker |
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ZAHRAABDDI/ZAHRAABDDI/output/github-snake.svg" alt="Snake animation" />
+</p>
+
+
