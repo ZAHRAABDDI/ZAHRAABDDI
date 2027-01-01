@@ -77,6 +77,6 @@
   <i>Thanks for visiting my profile! 💜</i>
 </p>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:C026D3,100:EC4899&height=120&section=footer)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:C026D3,100:EC4899&height=120&section=footer" alt="Footer" />
 
 
