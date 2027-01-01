@@ -12,3 +12,47 @@
 - 🌱 Currently improving my skills in PHP, OOP and MySQL
 - 🚀 Passionate about coding and continuous learning
 - 🤝 Open to internships and collaborative projects
+
+## 🛠️ Tech Stack & Tools
+
+### 🎨 Front-End
+[![Front-End](https://skillicons.dev/icons?i=html,css,tailwind,js)](https://skillicons.dev)
+
+### ⚙️ Back-End & Database
+[![Back-End](https://skillicons.dev/icons?i=php,mysql)](https://skillicons.dev)
+
+`SQL` `PDO` `OOP`
+
+### 💻 Development Tools
+[![Tools](https://skillicons.dev/icons?i=git,github,docker,vscode,figma,apache)](https://skillicons.dev)
+
+`Laragon` `MySQL Workbench` `phpMyAdmin`
+
+### 📐 Modeling & Project Management
+
+![UML](https://img.shields.io/badge/UML-9333EA?style=for-the-badge)
+![ERD](https://img.shields.io/badge/ERD-DB2777?style=for-the-badge)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-9333EA?style=for-the-badge)
+![Agile](https://img.shields.io/badge/Agile-DB2777?style=for-the-badge)
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZAHRAABDDI&theme=radical" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ZAHRAABDDI&theme=radical" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ZAHRAABDDI&theme=radical&hide_border=true" />
+</p>
+
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---------|-------------|--------------|
+| [Thimdrin](https://github.com/ZAHRAABDDI/Thimdrine) | Responsive website | Figma, HTML, CSS |
+| [Marchica Trips](https://github.com/ZAHRAABDDI?tab=repositories) | Tourism and reservation website | Figma, HTML, Tailwind CSS |
+| [Mediatheque DB](https://github.com/ZAHRAABDDI/Mediatheque-DB) | Library database design and management | SQL, MySQL, ERD |
+| [Mediatheque PHP](https://github.com/ZAHRAABDDI/Mediatheque-PHP) | Library management application | PHP, PDO, MySQL, Docker |
+
