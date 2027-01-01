@@ -49,11 +49,15 @@
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---------|-------------|--------------|
-| [Thimdrin](https://github.com/ZAHRAABDDI/Thimdrine) | Responsive website | Figma, HTML, CSS |
-| [Marchica Trips](https://github.com/ahmadboudallaa-cloud/Marchica-Trips) | Tourism and reservation website | Figma, HTML, Tailwind CSS || [Mediatheque DB](https://github.com/ZAHRAABDDI/Mediatheque-DB) | Library database design and management | SQL, MySQL, ERD |
-| [Mediatheque PHP](https://github.com/ZAHRAABDDI/Mediatheque-PHP) | Library management application | PHP, PDO, MySQL, Docker |
+| Project | Source Code | Live Demo |
+|---------|-------------|-----------|
+| 📚 Mediatheque PHP | [GitHub](https://github.com/ZAHRAABDDI/Mediatheque-PHP) | — |
+| 🌱 FloraDesk | [GitHub](https://github.com/ZAHRAABDDI/FloraDesk) | [View Website](https://zahraabddi.github.io/FloraDesk/) |
+| 🗃️ Mediatheque DB | [GitHub](https://github.com/ZAHRAABDDI/Mediatheque-DB) | — |
+| 🎓 Nour Academy | [GitHub](https://github.com/ZAHRAABDDI/Nour-Academy-part2) | [View Website](https://zahraabddi.github.io/Nour-Academy-part2/) |
+| 🌊 Marchica Trips | [GitHub](https://github.com/ahmadboudallaa-cloud/Marchica-Trips) | [View Website](https://marchica-trips-puce.vercel.app/) |
+| 🏡 Thimdrine | [GitHub](https://github.com/ZAHRAABDDI/Thimdrine) | [View Website](https://zahraabddi.github.io/Thimdrine/) |
+
 
 ## 🐍 Contribution Snake
 
