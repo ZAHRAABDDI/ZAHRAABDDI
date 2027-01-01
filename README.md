@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:C026D3,100:EC4899&height=220&section=header&text=Zahra%20Abddi&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20in%20Progress&descAlignY=60)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:C026D3,100:EC4899&height=220&section=header&text=Zahra%20Abddi&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20in%20Progress&descAlignY=60" alt="Header" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=D946EF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub;Web+Development+Student;Learning+Something+New+Every+Day" />
