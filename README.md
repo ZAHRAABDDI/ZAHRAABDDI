@@ -52,8 +52,7 @@
 | Project | Description | Technologies |
 |---------|-------------|--------------|
 | [Thimdrin](https://github.com/ZAHRAABDDI/Thimdrine) | Responsive website | Figma, HTML, CSS |
-| [Marchica Trips](https://github.com/ZAHRAABDDI?tab=repositories) | Tourism and reservation website | Figma, HTML, Tailwind CSS |
-| [Mediatheque DB](https://github.com/ZAHRAABDDI/Mediatheque-DB) | Library database design and management | SQL, MySQL, ERD |
+| [Marchica Trips](https://github.com/ahmadboudallaa-cloud/Marchica-Trips) | Tourism and reservation website | Figma, HTML, Tailwind CSS || [Mediatheque DB](https://github.com/ZAHRAABDDI/Mediatheque-DB) | Library database design and management | SQL, MySQL, ERD |
 | [Mediatheque PHP](https://github.com/ZAHRAABDDI/Mediatheque-PHP) | Library management application | PHP, PDO, MySQL, Docker |
 
 ## 🐍 Contribution Snake
