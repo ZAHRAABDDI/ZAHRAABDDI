@@ -47,6 +47,7 @@
   <img src="https://streak-stats.demolab.com?user=ZAHRAABDDI&theme=radical&hide_border=true" />
 </p>
 
+
 ## 🚀 Featured Projects
 
 | Project | Source Code | Live Demo |
@@ -57,6 +58,7 @@
 | 🎓 Nour Academy | [GitHub](https://github.com/ZAHRAABDDI/Nour-Academy-part2) | [View Website](https://zahraabddi.github.io/Nour-Academy-part2/) |
 | 🌊 Marchica Trips | [GitHub](https://github.com/ahmadboudallaa-cloud/Marchica-Trips) | [View Website](https://marchica-trips-puce.vercel.app/) |
 | 🏡 Thimdrine | [GitHub](https://github.com/ZAHRAABDDI/Thimdrine) | [View Website](https://zahraabddi.github.io/Thimdrine/) |
+
 
 
 ## 🐍 Contribution Snake
