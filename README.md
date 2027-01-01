@@ -62,4 +62,15 @@
   <img src="https://raw.githubusercontent.com/ZAHRAABDDI/ZAHRAABDDI/output/github-snake.svg" alt="Snake animation" />
 </p>
 
+## 💌 Connect with Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/zahra-abddi-874326354/">
+    <img src="https://img.shields.io/badge/LinkedIn-9333EA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:zahraabddi31@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
 
